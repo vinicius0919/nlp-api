@@ -73,6 +73,20 @@ app.post("/extract-job-data", async (req, res) => {
   }
 });
 
+app.get("/", (req, res) => {
+    const endpointInfo = {
+        message: "Welcome to the NLP API for Job Description Extraction!",
+        endpoints: {
+            extractJobData: {
+                method: "POST",
+                path: "/extract-job-data",
+                description: "Extract structured job data from a job description text"
+            }
+        }
+    };
+    res.json(endpointInfo);
+});
+
 app.listen(port, () => {
   console.log(`App listening at http://localhost:${port}`);
 });
