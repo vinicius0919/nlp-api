@@ -12,9 +12,16 @@ A API recebe um texto bruto contendo a descrição de uma vaga e retorna um JSON
 - **Link da vaga**
 - **Confidence Score**
 
+
 Ideal para pipelines de recrutamento, análises automatizadas, ETL de vagas e bots de scraping.
 
 ---
+## **📃Exemplo de request:**
+```
+{
+    "job_description": "texto"
+}
+```
 
 ## 🚀 Tecnologias Utilizadas
 
